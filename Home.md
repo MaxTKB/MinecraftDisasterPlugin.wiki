@@ -1,6 +1,7 @@
 Welcome to the MinecraftDisasterPlugin wiki!
 
 Commands:
+
 /disaster - Main command for the disaster plugin, other commands are sub-commands of this. Alternatives are /d and /dis.
 
 /disaster enable <time> <countdown> - Will start the disaster cycle after "countdown" amount of time in seconds and will perform a disaster every "time" amount of time (in minutes). For example, if you run /disaster enable 3 5, a five second countdown timer will start, then the disaster cycle will begin and a random disaster will occur every three minutes. If no time or countdown is given, default values will be used instead. Default time is five minutes and default countdown is 10 seconds. Alterative version of the command is /disaster start <time> <countdown>
