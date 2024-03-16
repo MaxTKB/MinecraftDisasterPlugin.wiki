@@ -6,5 +6,6 @@ Welcome to the MinecraftDisasterPlugin wiki!
   * /disaster disable - Will stop the disaster cycle. Alterative version of the command is /disaster stop.
   * /disaster force <disasterId> - Will perform a given disaster. For example if you run /disaster creeper, it will perform the Charged Creeper disaster.
   * /disaster force potion <effectId> - Will perform the Potion Effect disaster with a given effectId. If no effectId is given it will perform the disaster with a random effect.
+  * /disaster force health restore - Will restore player health to default value (20.0 or 10 hearts). Used as a failsafe if the user stops the disaster cycle, or disconnects before health has been automatically restored.
   * /disaster time <time> - Allows you to set the time between disasters without starting the disaster cycle.
   * /disaster countdown <countdown> - Allows you to set the countdown without starting the disaster cycle.
