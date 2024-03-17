@@ -25,3 +25,18 @@ Welcome to the MinecraftDisasterPlugin wiki!
   * Undead Invasion Disaster - Will spawn 1 of the following undead creatures within a 10 block radius of each player: Zombie, Skeleton, Drowned, Husk, Stray, Wither Skeleton, Zombified Piglin. The mobs will all be hostile to the player and attack them and any mobs that burn during the day will be wearing a leather helmet to protect them. If the difficulty is set to peaceful, the disaster will fail.
   * Shuffle Inventory Disaster - Will shuffle every item in the player's inventory, including their offhand and armour slots.
   * Swap Inventory Disaster - Will swap the inventories of each player in the server. If there is one or less players in the server, the disaster will fail.
+
+* Planned/potential disasters:
+  * No Jumping Disaster - Either the players lose the ability to jump or will immediately be killed if they jump.
+  * Warden Disaster - Spawn a Warden within a radius of each player, despawn the warden after a certain amount of time (maybe a minute). This might not work well though since if it spawns in the open, players can easily run away.
+  * Phantom Attack Disaster - Spawn the maximum amount of phantoms for each player, based on difficulty or just spawn 4 phantoms.
+  * Sunburn Disaster - For the duration of the disaster, players will burn when in direct sunlight, will only be saved if they are under a block, wearing a full set of armour, or in water.
+  * Time Warp Disaster - Temporarily changes the speed of in game time, effectively uses the /tick command to change the speed of the game.
+  * Frozen Disaster - Freezes every player in place for a set amount of time, they can move their head but will not be able to move using WASD. This could be achieved by setting player speed to 0 or applying a high slowness effect, however they can still move by jumping with slowness.
+  * Reverse Movement Disaster - Reverses the movement keys for every player, when they press move left they will move right, when they press move forward they will move backwards and vice versa.
+  * Killer Bunny Disaster - Will spawn a killer bunny (or multiple depending on how easy it is) on each player.
+  * Realistic Spider Disaster - Will spawn a bunch of small spiders of varying size, some will be very small some will be slightly bigger but all will be smaller than a default spider. This can be achieved using the scale attribute.
+  * Become Tiny Disaster - Make the player tiny and fragile. Achievable with the scale attribute.
+  * Become Giant Disaster - Make the player giant so they are a big target or get stuck.
+  * Giant Mob Attack - Spawn a giant mob to attack the player, using the scale attribute.
+  * Mini Boss Attack - Spawn a mini-boss version of a mob, perhaps a scaled up mob that has more health and does more damage.
