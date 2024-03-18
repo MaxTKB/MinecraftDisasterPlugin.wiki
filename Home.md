@@ -35,6 +35,7 @@ Welcome to the MinecraftDisasterPlugin wiki!
   * Frozen Disaster - Freezes every player in place for a set amount of time, they can move their head but will not be able to move using WASD. This could be achieved by setting player speed to 0 or applying a high slowness effect, however they can still move by jumping with slowness.
   * Reverse Movement Disaster - Reverses the movement keys for every player, when they press move left they will move right, when they press move forward they will move backwards and vice versa.
   * Killer Bunny Disaster - Will spawn a killer bunny (or multiple depending on how easy it is) on each player.
+  * **THE FOLLOWING WILL LIKELY ONLY BE ADDED IN THE NEXT MINECRAFT UPDATE**
   * Realistic Spider Disaster - Will spawn a bunch of small spiders of varying size, some will be very small some will be slightly bigger but all will be smaller than a default spider. This can be achieved using the scale attribute.
   * Become Tiny Disaster - Make the player tiny and fragile. Achievable with the scale attribute.
   * Become Giant Disaster - Make the player giant so they are a big target or get stuck.
