@@ -1,4 +1,9 @@
-Welcome to the MinecraftDisasterPlugin wiki!
+# Welcome to the MinecraftDisasterPlugin wiki!
+
+This plugin, when enabled will start a 10 second countdown, then produce a random disaster every 5 minutes, with the intent to add more fun, challenge and unpredictability to your Minecraft experience. The countdown, and time between disasters can be changed, with the defaults being 10 seconds and 5 minutes respectively.
+
+Below you will find: a list of commands, their usage and an explanation of the command, a list detailing the currently implemented disasters and what they do, a list of planned disasters that will hopefully be added in the future.
+
 
 * Commands:
   * /disaster - Main command for the disaster plugin, other commands are sub-commands of this. Alternatives are /d and /dis.
