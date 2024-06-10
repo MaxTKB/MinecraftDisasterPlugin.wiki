@@ -30,12 +30,12 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * Undead Invasion Disaster - Will spawn 1 of the following undead creatures within a 10 block radius of each player: Zombie, Skeleton, Drowned, Husk, Stray, Wither Skeleton, Zombified Piglin. The mobs will all be hostile to the player and attack them and any mobs that burn during the day will be wearing a leather helmet to protect them. If the difficulty is set to peaceful, the disaster will fail.
   * Shuffle Inventory Disaster - Will shuffle every item in the player's inventory, including their offhand and armour slots.
   * Swap Inventory Disaster - Will swap the inventories of each player in the server. If there is one or less players in the server, the disaster will fail.
+* Sunburn Disaster - For the duration of the disaster, players will burn when in direct sunlight, will only be saved if they are under a block, wearing a full set of armour, or in water.
 
 * Planned/potential disasters:
   * No Jumping Disaster - Either the players lose the ability to jump or will immediately be killed if they jump.
   * Warden Disaster - Spawn a Warden within a radius of each player, despawn the warden after a certain amount of time (maybe a minute). This might not work well though since if it spawns in the open, players can easily run away.
   * Phantom Attack Disaster - Spawn the maximum amount of phantoms for each player, based on difficulty or just spawn 4 phantoms.
-  * Sunburn Disaster - For the duration of the disaster, players will burn when in direct sunlight, will only be saved if they are under a block, wearing a full set of armour, or in water.
   * Time Warp Disaster - Temporarily changes the speed of in game time, effectively uses the /tick command to change the speed of the game.
   * Frozen Disaster - Freezes every player in place for a set amount of time, they can move their head but will not be able to move using WASD. This could be achieved by setting player speed to 0 or applying a high slowness effect, however they can still move by jumping with slowness.
   * Reverse Movement Disaster - Reverses the movement keys for every player, when they press move left they will move right, when they press move forward they will move backwards and vice versa.
