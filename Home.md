@@ -30,7 +30,7 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * Undead Invasion Disaster - Will spawn 1 of the following undead creatures within a 10 block radius of each player: Zombie, Skeleton, Drowned, Husk, Stray, Wither Skeleton, Zombified Piglin. The mobs will all be hostile to the player and attack them and any mobs that burn during the day will be wearing a leather helmet to protect them. If the difficulty is set to peaceful, the disaster will fail.
   * Shuffle Inventory Disaster - Will shuffle every item in the player's inventory, including their offhand and armour slots.
   * Swap Inventory Disaster - Will swap the inventories of each player in the server. If there is one or less players in the server, the disaster will fail.
-* Sunburn Disaster - For the duration of the disaster, players will burn when in direct sunlight, will only be saved if they are under a block, wearing a full set of armour, or in water.
+  * Sunburn Disaster - For the duration of the disaster, players will burn when in direct sunlight, will only be saved if they are under a block, wearing a full set of armour, or in water.
 
 * Planned/potential disasters:
   * No Jumping Disaster - Either the players lose the ability to jump or will immediately be killed if they jump.
