@@ -32,6 +32,7 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * Swap Inventory Disaster - Will swap the inventories of each player in the server. If there is one or less players in the server, the disaster will fail.
   * Sunburn Disaster - For the duration of the disaster, players will burn when in direct sunlight, will only be saved if they are under a block, wearing a full set of armour, or in water.
   * Realistic Spider (Arachnophobia) Disaster - Spawns a group of tiny, realistically sized spiders around each player which will attack them, but will also die with just one hit
+  * Giant Disaster - Spawns a giant that attacks the player.
 
 * Planned/potential disasters:
   * No Jumping Disaster - Either the players lose the ability to jump or will immediately be killed if they jump.
@@ -44,5 +45,4 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * **THE FOLLOWING WILL LIKELY ONLY BE ADDED IN THE NEXT MINECRAFT UPDATE**
   * Become Tiny Disaster - Make the player tiny and fragile. Achievable with the scale attribute.
   * Become Giant Disaster - Make the player giant so they are a big target or get stuck.
-  * Giant Mob Attack - Spawn a giant mob to attack the player, using the scale attribute.
   * Mini Boss Attack - Spawn a mini-boss version of a mob, perhaps a scaled up mob that has more health and does more damage.
