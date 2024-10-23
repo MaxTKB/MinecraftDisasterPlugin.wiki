@@ -34,12 +34,12 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * Realistic Spider (Arachnophobia) Disaster - Spawns a group of tiny, realistically sized spiders around each player which will attack them, but will also die with just one hit
   * Giant Disaster - Spawns a giant that attacks the player.
   * Killer Bunny Disaster - Will spawn a killer bunny on each player (may modify to spawn multiple if it is too easy).
+  * Time Warp Disaster - Temporarily changes the speed of in game time, either speeding up or slowing down the game. (Only slows gravity, can't speed it up)
 
 * Planned/potential disasters:
   * No Jumping Disaster - Either the players lose the ability to jump or will immediately be killed if they jump.
   * Warden Disaster - Spawn a Warden within a radius of each player, despawn the warden after a certain amount of time (maybe a minute). This might not work well though since if it spawns in the open, players can easily run away.
   * Phantom Attack Disaster - Spawn the maximum amount of phantoms for each player, based on difficulty or just spawn 4 phantoms.
-  * Time Warp Disaster - Temporarily changes the speed of in game time, effectively uses the /tick command to change the speed of the game.
   * Frozen Disaster - Freezes every player in place for a set amount of time, they can move their head but will not be able to move using WASD. This could be achieved by setting player speed to 0 or applying a high slowness effect, however they can still move by jumping with slowness.
   * Reverse Movement Disaster - Reverses the movement keys for every player, when they press move left they will move right, when they press move forward they will move backwards and vice versa.
   * **THE FOLLOWING WILL LIKELY ONLY BE ADDED IN THE NEXT MINECRAFT UPDATE**
