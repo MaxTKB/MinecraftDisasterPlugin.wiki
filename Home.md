@@ -42,7 +42,7 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * Phantom Attack Disaster - Spawn the maximum amount of phantoms for each player, based on difficulty or just spawn 4 phantoms.
   * Frozen Disaster - Freezes every player in place for a set amount of time, they can move their head but will not be able to move using WASD. This could be achieved by setting player speed to 0 or applying a high slowness effect, however they can still move by jumping with slowness.
   * Reverse Movement Disaster - Reverses the movement keys for every player, when they press move left they will move right, when they press move forward they will move backwards and vice versa.
-  * **THE FOLLOWING WILL LIKELY ONLY BE ADDED IN THE NEXT MINECRAFT UPDATE**
   * Become Tiny Disaster - Make the player tiny and fragile. Achievable with the scale attribute.
   * Become Giant Disaster - Make the player giant so they are a big target or get stuck.
   * Mini Boss Attack - Spawn a mini-boss version of a mob, perhaps a scaled up mob that has more health and does more damage.
+  * Short Arms - Temporarily decrease the block reach of every player
