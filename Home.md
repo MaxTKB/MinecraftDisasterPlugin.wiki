@@ -36,13 +36,13 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * Killer Bunny Disaster - Will spawn a killer bunny on each player (may modify to spawn multiple if it is too easy).
   * Time Warp Disaster - Temporarily changes the speed of in game time, either speeding up or slowing down the game. (Only slows gravity, can't speed it up)
   * No Jumping Disaster - Players lose the ability to jump, in order to go up, they must use slabs, stairs, water or ladders.
+  * Short Arms - Temporarily decrease the block reach of every player
+  * Warden Disaster - Spawn a Warden within a radius of each player, the warden automatically despawns after the disaster timer runs out.
 
 * Planned/potential disasters:
-  * Warden Disaster - Spawn a Warden within a radius of each player, despawn the warden after a certain amount of time (maybe a minute). This might not work well though since if it spawns in the open, players can easily run away.
   * Phantom Attack Disaster - Spawn the maximum amount of phantoms for each player, based on difficulty or just spawn 4 phantoms.
   * Frozen Disaster - Freezes every player in place for a set amount of time, they can move their head but will not be able to move using WASD. This could be achieved by setting player speed to 0 or applying a high slowness effect, however they can still move by jumping with slowness.
   * Reverse Movement Disaster - Reverses the movement keys for every player, when they press move left they will move right, when they press move forward they will move backwards and vice versa.
   * Become Tiny Disaster - Make the player tiny and fragile. Achievable with the scale attribute.
   * Become Giant Disaster - Make the player giant so they are a big target or get stuck.
   * Mini Boss Attack - Spawn a mini-boss version of a mob, perhaps a scaled up mob that has more health and does more damage.
-  * Short Arms - Temporarily decrease the block reach of every player
