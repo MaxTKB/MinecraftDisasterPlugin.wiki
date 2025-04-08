@@ -16,9 +16,9 @@ Below you will find: a list of commands, their usage and an explanation of the c
   * /disaster countdown <countdown> - Allows you to set the countdown without starting the disaster cycle.
 
 * Implemented Disasters:
-  * Potion Effect Disaster - Will apply a random negative potion effect to every player on the server. The possible effects are Blindness, Darkness, Hunger 2, Levitation, Mining Fatigue 2, Nausea, Poison, Slowness 2, Weakness 2 and Wither. The potion effect will be random for each player, it is not guaranteed that each player will receive the same potion effect.
+  * Potion Effect Disaster - Will apply a random negative potion effect to every player on the server. The possible effects are Blindness, Darkness, Hunger 2, Levitation, Mining Fatigue 2, Nausea, Poison, Slowness 2, Weakness 2, Wither and Infested. The potion effect will be random for each player, it is not guaranteed that each player will receive the same potion effect.
   * Teleport Disaster - Every player will be teleported to a random location within a 50 block radius of their current location.
-  * Raid Disaster - Will spawn a max level raid based on what the difficulty is set to. A unique raid party will spawn for each player and the raid will spawn within a 15 block radius of each player. For example, if there are 3 players, 3 different raids will be spawned, 1 for each player. If the difficulty is set to peaceful the disaster will fail.
+  * Raid Disaster - Picks a random person and spawns a max level raid near their location, based on what the difficulty is set to. If the difficulty is set to peaceful the disaster will fail.
   * Delete Item Disaster - Will delete the item in the main hand of every player.
   * Charged Creeper Disaster - Will spawn a charged creeper within a 10 block radius of each player. If difficulty is set to peaceful, disaster will fail.
   * Ghast Disaster - Will spawn 3 Ghasts within a 20 block radius of each player. If difficulty is set to peaceful, disaster will fail.
